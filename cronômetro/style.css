@@ -6,11 +6,11 @@
 .container{
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     gap: 1rem;
-    padding-top: 16rem;
     background-color: #f1f1f1;
-    height: 100vh;
+    min-height: 100vh;
 }
 .container h1{
     color: #6817ff;
@@ -27,19 +27,19 @@
     justify-content: center;
     align-items: center;
     margin-right: 10px;
-    color: #161616;
+    color: #363636;
     min-width: 120px;
 }
 .separator{
     padding: 0 10px;
-    color: #161616;
+    color: #202020;
 }
 #milliseconds{
     font-size: 48px;
-    color: #161616;
+    color: #363636;
     height: 92px;
 }
-.buttons{
+.pButtons{
     display: flex;
     gap: 1rem;
 }
@@ -63,5 +63,8 @@
     color: #fff;
 }
 #pauseBtn, #resumeBtn, #resetBtn{
+    display: none;
+}
+#backBtn{
     display: none;
 }
